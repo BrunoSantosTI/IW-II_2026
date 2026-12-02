@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Perfil</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Perfil Pessoal</h1>
+        <p class="descricao">
+            Preencha suas informações pessoais e seus interesses.
+        </p>
+
+        <form id="meuFormulario">
+
+            <h2>Informações pessoais</h2>
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone">
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" min="1" required>
+
+            <label for="nascimento">Data de nascimento:</label>
+            <input type="date" id="nascimento" name="nascimento">
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade">
+
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado">
+                <option value="">Selecione</option>
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PR">Paraná</option>
+                <option value="BA">Bahia</option>
+                <option value="Outro">Outro</option>
+            </select>
+
+            <h2>Formação e profissão</h2>
+
+            <label for="escolaridade">Escolaridade:</label>
+            <select id="escolaridade" name="escolaridade">
+                <option value="">Selecione</option>
+                <option value="Fundamental">Ensino Fundamental</option>
+                <option value="Medio">Ensino Médio</option>
+                <option value="Tecnico">Ensino Técnico</option>
+                <option value="Superior">Ensino Superior</option>
+                <option value="PosGraduacao">Pós-graduação</option>
+            </select>
+
+            <label for="profissao">Profissão ou área de estudo:</label>
+            <input type="text" id="profissao" name="profissao">
+
+            <label for="instituicao">Escola ou instituição:</label>
+            <input type="text" id="instituicao" name="instituicao">
+
+            <h2>Interesses pessoais</h2>
+
+            <label for="hobby">Principal hobby:</label>
+            <input type="text" id="hobby" name="hobby">
+
+            <label for="esporte">Esporte favorito:</label>
+            <input type="text" id="esporte" name="esporte">
+
+            <label for="musica">Estilo musical favorito:</label>
+            <input type="text" id="musica" name="musica">
+
+            <label for="filme">Filme ou série favorito:</label>
+            <input type="text" id="filme" name="filme">
+
+            <label for="livro">Livro favorito:</label>
+            <input type="text" id="livro" name="livro">
+
+            <label for="comida">Comida favorita:</label>
+            <input type="text" id="comida" name="comida">
+
+            <label for="viagem">Lugar que gostaria de conhecer:</label>
+            <input type="text" id="viagem" name="viagem">
+
+            <h2>Sobre você</h2>
+
+            <label for="qualidade">Principal qualidade:</label>
+            <input type="text" id="qualidade" name="qualidade">
+
+            <label for="objetivo">Principal objetivo:</label>
+            <textarea id="objetivo" name="objetivo" rows="3"></textarea>
+
+            <label for="sonho">Um sonho que deseja realizar:</label>
+            <textarea id="sonho" name="sonho" rows="3"></textarea>
+
+            <label for="observacoes">Informações adicionais:</label>
+            <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+            <button type="submit">Enviar formulário</button>
+
+            <button type="reset" class="btn-reset">
+                Limpar formulário
+            </button>
+
+        </form>
+
+        <h2>Dados cadastrados</h2>
+        <pre id="resultado">Os dados aparecerão aqui após o envio.</pre>
+
+    </div>
+
+</body>
+</html>
